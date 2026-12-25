@@ -1,6 +1,18 @@
+<div align="center">
+
 # Hi, I'm Aditya Koli 👋
 
-### AI/ML Engineering Student | Python | Machine Learning | Building Practical AI Projects
+### AI/ML Engineering Student | Python | Machine Learning
+
+**Learning Machine Learning by Building Real-World Projects.**
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Projects-orange)
+![Status](https://img.shields.io/badge/Status-Active-success)
+![Projects](https://img.shields.io/badge/Projects-10-purple)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+</div>
 
 I’m an engineering student focused on learning AI and Machine Learning through hands-on projects. I enjoy working with data, experimenting with ML models, and building practical applications that solve real problems.
 
